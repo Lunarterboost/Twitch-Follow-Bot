@@ -2,7 +2,7 @@
 
 A Windows desktop application for automated Twitch follow campaigns using OAuth tokens. Features a modern interface, flexible delivery pacing, Discord account linking, and real-time session telemetry — all packed into a single `.exe`.
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows%20EXE-2f81f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phantomshiclimb/Twitch-Follow-Bot/releases/tag/followbot)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20EXE-2f81f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lunarterboost/Twitch-Follow-Bot/releases/tag/TwitchFollowBot)
 
 ![Twitch Tool Preview](screenshot-panel.webp)
 
@@ -22,7 +22,7 @@ A Windows desktop application for automated Twitch follow campaigns using OAuth 
 
 ## Install & Usage
 
-1. Download `twitch tool.exe` from the [release page](https://github.com/Phantomshiclimb/Twitch-Follow-Bot/releases/tag/followbot).
+1. Download `twitch tool.exe` from the [release page](https://github.com/Lunarterboost/Twitch-Follow-Bot/releases/tag/TwitchFollowBot).
 2. Run `twitch tool.exe` on Windows.
 3. Click **Connect a Discord account** in the top bar to link your profile.
 4. Enter your target channel, adjust the follower count, delay, and delivery mode, then click **Start campaign**.
